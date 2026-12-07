@@ -9,192 +9,96 @@ version: https://codecheck.org.uk/spec/config/2.0/
 # Output files that are reproduced in the check, relative to this file;
 # the reproduced copies go into .codecheck/outputs/ with the same paths
 manifest:
-- file: scripts/Analysis/6HNL/Figs/imgs_endosomes_zoom.png
-  comment: ''
-- file: scripts/Analysis/6HNL/Figs/imgs_anterior_zoom.png
-  comment: ''
-- file: scripts/Analysis/6HNL/Figs/imgs.png
-  comment: ''
-- file: scripts/Analysis/6HNL/Figs/conc_profile_wt_vs_6hnl.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_main.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s1.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s2.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_main_free.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s1_free.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s2_free.png
-  comment: ''
-- file: scripts/Analysis/DimerModelFitting/Figs/parameters.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/imgs_fragment.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/par3mut_imgs_zoom.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/imgs_endosomes_zoom.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/fraction_prbh.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/imgs_anterior_zoom.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/par3mut_imgs.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/imgs.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/conc_profile_wt_vs_gcn4.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/par3mut_frac.png
-  comment: ''
-- file: scripts/Analysis/GCN4/Figs/imgs_prbh.png
-  comment: ''
-- file: scripts/Analysis/Meiosis/Figs/posterior_pm_fraction.png
-  comment: ''
-- file: scripts/Analysis/Meiosis/Figs/cytoplasm_fraction.png
-  comment: ''
-- file: scripts/Analysis/Meiosis/Figs/timelapse.png
-  comment: ''
-- file: scripts/Analysis/Mlc4/Figs/saibr_wt_gcn4.png
-  comment: ''
-- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_wt.png
-  comment: ''
-- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_gcn4.png
-  comment: ''
-- file: scripts/Analysis/ModelNonlinearity/Figs/rundowns_log.png
-  comment: ''
-- file: scripts/Analysis/ModelNonlinearity/Figs/exponents.png
-  comment: ''
-- file: scripts/Analysis/ModelNonlinearity/Figs/exponents_cbar.png
-  comment: ''
-- file: scripts/Analysis/ModelNonlinearity/Figs/dimerisation.png
-  comment: ''
-- file: scripts/Analysis/Nop1/Figs/brood_size_ctrl.png
-  comment: ''
-- file: scripts/Analysis/Nop1/Figs/brood_size_nop1.png
-  comment: ''
-- file: scripts/Analysis/Nop1/Figs/2cell_nop1.png
-  comment: ''
-- file: scripts/Analysis/Optogenetics/Figs/imgs_1x2.png
-  comment: ''
-- file: scripts/Analysis/Optogenetics/Figs/pie_pre.png
-  comment: ''
-- file: scripts/Analysis/Optogenetics/Figs/pie_post.png
-  comment: ''
-- file: scripts/Analysis/PhRundown/Figs/ph_rundown_log.png
-  comment: ''
-- file: scripts/Analysis/PhRundown/Figs/ph_exponent.png
-  comment: ''
-- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio.png
-  comment: ''
 - file: scripts/Analysis/PolarisedVsUniform/Figs/embryos_composite.png
-  comment: ''
-- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio_l109r.png
-  comment: ''
-- file: scripts/Analysis/PolarisedVsUniform/Figs/s241a.png
-  comment: ''
-- file: scripts/Analysis/PolarisedVsUniform/Figs/s241a_imgs.png
-  comment: ''
-- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/membg_comparison.png
-  comment: ''
-- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/membg_comparison_legend.png
-  comment: ''
-- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/cytbg.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/truth.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/toy_profile2.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/toy_profile1.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/membrane_signal_profile.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_signal_profile.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/membrane_concentration_profile.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_concentration_profile.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_signal_image.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/membrane_signal_image.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/simulated_image.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/model0.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/model1.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/truth_zoom.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/model0_zoom.png
-  comment: ''
-- file: scripts/Analysis/QuantificationMethod/Figs/model1_zoom.png
-  comment: ''
-- file: scripts/Analysis/RingCombinedMutants/Figs/mcr.png
-  comment: ''
-- file: scripts/Analysis/RingCombinedMutants/Figs/l50r_l109r.png
-  comment: ''
-- file: scripts/Analysis/RingFragment/Figs/ring_fragment.png
-  comment: ''
-- file: scripts/Analysis/RingFragment/Figs/mNG_fragment.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/ratio_profile_rnai.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/ratio_profile_wt_vs_c56s.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/img_ph.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/img_ph_ring.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/img_ph_ring_c56s.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par2.png
-  comment: ''
-- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par6.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/log_ols_pooled.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/log_ols_polarised.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/log_ols_uniform.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/log_ols_uniform_whole_embryo.png
-  comment: ''
+  comment: Figure 1D
+- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio.png
+  comment: Figure 1E
+- file: scripts/Analysis/PhRundown/Figs/ph_exponent.png
+  comment: Figure 1F (left)
+- file: scripts/Analysis/PhRundown/Figs/ph_rundown_log.png
+  comment: Figure 1F (right)
 - file: scripts/Analysis/RundownsRegression/Figs/for_paper_c56s_rundown.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/for_paper_l109r_rundown.png
-  comment: ''
+  comment: Figure 1G (left)
 - file: scripts/Analysis/RundownsRegression/Figs/for_paper_exponents.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/for_paper_exponents_l109r.png
-  comment: ''
-- file: scripts/Analysis/RundownsRegression/Figs/rundown_schematic.png
-  comment: ''
-- file: scripts/Analysis/SecMals/Figs/titration.png
-  comment: ''
+  comment: Figure 1G (right)
+- file: scripts/Analysis/RingFragment/Figs/ring_fragment.png
+  comment: Figure 2A (top)
+- file: scripts/Analysis/RingFragment/Figs/mNG_fragment.png
+  comment: Figure 2A (bottom)
+- file: scripts/Analysis/RingPh/Figs/img_ph.png
+  comment: Figure 2B (1)
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring.png
+  comment: Figure 2B (2)
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_c56s.png
+  comment: Figure 2B (3)
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par2.png
+  comment: Figure 2B (4)
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par6.png
+  comment: Figure 2B (5)
+- file: scripts/Analysis/RingPh/Figs/ratio_profile_wt_vs_c56s.png
+  comment: Figure 2C (left)
+- file: scripts/Analysis/RingPh/Figs/ratio_profile_rnai.png
+  comment: Figure 2C (right)
 - file: scripts/Analysis/SecMals/Figs/wt_titration.png
-  comment: ''
+  comment: Figure 2F
 - file: scripts/Analysis/SecMals/Figs/L109R.png
-  comment: ''
+  comment: Figure 2G
+- file: scripts/Analysis/SecMals/Figs/titration.png
+  comment: Figure 2H
+- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio_l109r.png
+  comment: Figure 2I
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_l109r_rundown.png
+  comment: Figure 2J (left)
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_exponents_l109r.png
+  comment: Figure 2J (right)
+- file: scripts/Analysis/Nop1/Figs/2cell_nop1.png
+  comment: Figure 2K
+- file: scripts/Analysis/Nop1/Figs/brood_size_ctrl.png
+  comment: Figure 2L (left)
+- file: scripts/Analysis/Nop1/Figs/brood_size_nop1.png
+  comment: Figure 2L (right)
+- file: scripts/Analysis/ModelNonlinearity/Figs/exponents.png
+  comment: Figure 3B
+- file: scripts/Analysis/ModelNonlinearity/Figs/exponents_cbar.png
+  comment: Figure 3B (colourbar)
+- file: scripts/Analysis/ModelNonlinearity/Figs/rundowns_log.png
+  comment: Figure 3C
+- file: scripts/Analysis/ModelNonlinearity/Figs/dimerisation.png
+  comment: Figure 3D
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_main_free.png
+  comment: Figure 3F
+- file: scripts/Analysis/GCN4/Figs/imgs.png
+  comment: Figure 4A (left)
+- file: scripts/Analysis/GCN4/Figs/imgs_anterior_zoom.png
+  comment: Figure 4A (top right)
+- file: scripts/Analysis/GCN4/Figs/imgs_endosomes_zoom.png
+  comment: Figure 4A (bottom right)
+- file: scripts/Analysis/GCN4/Figs/conc_profile_wt_vs_gcn4.png
+  comment: Figure 4B
+- file: scripts/Analysis/GCN4/Figs/imgs_fragment.png
+  comment: Figure 4C
+- file: scripts/Analysis/Mlc4/Figs/saibr_wt_gcn4.png
+  comment: Figure 4D
+- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_wt.png
+  comment: Figure 4E (top)
+- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_gcn4.png
+  comment: Figure 4E (bottom)
+- file: scripts/Analysis/GCN4/Figs/imgs_prbh.png
+  comment: Figure 4G
 - file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_eq.png
-  comment: ''
+  comment: Figure 5A
 - file: scripts/Analysis/ThreeCompartmentModel/Figs/timelapse.png
-  comment: ''
+  comment: Figure 5C
 - file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_mp.png
-  comment: ''
-- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_pre_sb.png
-  comment: ''
-- file: scripts/Analysis/ThreeCompartmentModel/Figs/kon.png
-  comment: ''
-- file: scripts/Analysis/ThreeCompartmentModel/Figs/koff.png
-  comment: ''
-- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_empty.png
-  comment: ''
-- file: scripts/Analysis/ThreeCompartmentModel/Figs/timescale.png
-  comment: ''
+  comment: Figure 5D
+- file: scripts/Analysis/GCN4/Figs/par3mut_imgs.png
+  comment: Figure 5E (left)
+- file: scripts/Analysis/GCN4/Figs/par3mut_imgs_zoom.png
+  comment: Figure 5E (right)
+- file: scripts/Analysis/GCN4/Figs/par3mut_frac.png
+  comment: Figure 5F
+- file: scripts/Analysis/GCN4/Figs/fraction_prbh.png
+  comment: Figure 5H
 
 paper:
   title: Optimized PAR-2 RING dimerization mediates cooperative and selective membrane binding for robust cell polarity
