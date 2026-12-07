@@ -9,30 +9,228 @@ version: https://codecheck.org.uk/spec/config/2.0/
 # Output files that are reproduced in the check, relative to this file;
 # the reproduced copies go into .codecheck/outputs/ with the same paths
 manifest:
-  - file: example_output.txt
-    comment: TODO describe the file, e.g. 'Figure 1 in the paper'
+- file: scripts/Analysis/6HNL/Figs/imgs_endosomes_zoom.png
+  comment: ''
+- file: scripts/Analysis/6HNL/Figs/imgs_anterior_zoom.png
+  comment: ''
+- file: scripts/Analysis/6HNL/Figs/imgs.png
+  comment: ''
+- file: scripts/Analysis/6HNL/Figs/conc_profile_wt_vs_6hnl.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_main.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s1.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s2.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_main_free.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s1_free.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/model_fit_s2_free.png
+  comment: ''
+- file: scripts/Analysis/DimerModelFitting/Figs/parameters.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/imgs_fragment.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/par3mut_imgs_zoom.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/imgs_endosomes_zoom.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/fraction_prbh.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/imgs_anterior_zoom.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/par3mut_imgs.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/imgs.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/conc_profile_wt_vs_gcn4.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/par3mut_frac.png
+  comment: ''
+- file: scripts/Analysis/GCN4/Figs/imgs_prbh.png
+  comment: ''
+- file: scripts/Analysis/Meiosis/Figs/posterior_pm_fraction.png
+  comment: ''
+- file: scripts/Analysis/Meiosis/Figs/cytoplasm_fraction.png
+  comment: ''
+- file: scripts/Analysis/Meiosis/Figs/timelapse.png
+  comment: ''
+- file: scripts/Analysis/Mlc4/Figs/saibr_wt_gcn4.png
+  comment: ''
+- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_wt.png
+  comment: ''
+- file: scripts/Analysis/Mlc4/Figs/timelapse_quantification_gcn4.png
+  comment: ''
+- file: scripts/Analysis/ModelNonlinearity/Figs/rundowns_log.png
+  comment: ''
+- file: scripts/Analysis/ModelNonlinearity/Figs/exponents.png
+  comment: ''
+- file: scripts/Analysis/ModelNonlinearity/Figs/exponents_cbar.png
+  comment: ''
+- file: scripts/Analysis/ModelNonlinearity/Figs/dimerisation.png
+  comment: ''
+- file: scripts/Analysis/Nop1/Figs/brood_size_ctrl.png
+  comment: ''
+- file: scripts/Analysis/Nop1/Figs/brood_size_nop1.png
+  comment: ''
+- file: scripts/Analysis/Nop1/Figs/2cell_nop1.png
+  comment: ''
+- file: scripts/Analysis/Optogenetics/Figs/imgs_1x2.png
+  comment: ''
+- file: scripts/Analysis/Optogenetics/Figs/pie_pre.png
+  comment: ''
+- file: scripts/Analysis/Optogenetics/Figs/pie_post.png
+  comment: ''
+- file: scripts/Analysis/PhRundown/Figs/ph_rundown_log.png
+  comment: ''
+- file: scripts/Analysis/PhRundown/Figs/ph_exponent.png
+  comment: ''
+- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio.png
+  comment: ''
+- file: scripts/Analysis/PolarisedVsUniform/Figs/embryos_composite.png
+  comment: ''
+- file: scripts/Analysis/PolarisedVsUniform/Figs/mc_ratio_l109r.png
+  comment: ''
+- file: scripts/Analysis/PolarisedVsUniform/Figs/s241a.png
+  comment: ''
+- file: scripts/Analysis/PolarisedVsUniform/Figs/s241a_imgs.png
+  comment: ''
+- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/membg_comparison.png
+  comment: ''
+- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/membg_comparison_legend.png
+  comment: ''
+- file: scripts/Analysis/QuantificationCalibrationComparison/Figs/cytbg.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/truth.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/toy_profile2.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/toy_profile1.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/membrane_signal_profile.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_signal_profile.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/membrane_concentration_profile.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_concentration_profile.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/cytoplasmic_signal_image.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/membrane_signal_image.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/simulated_image.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/model0.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/model1.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/truth_zoom.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/model0_zoom.png
+  comment: ''
+- file: scripts/Analysis/QuantificationMethod/Figs/model1_zoom.png
+  comment: ''
+- file: scripts/Analysis/RingCombinedMutants/Figs/mcr.png
+  comment: ''
+- file: scripts/Analysis/RingCombinedMutants/Figs/l50r_l109r.png
+  comment: ''
+- file: scripts/Analysis/RingFragment/Figs/ring_fragment.png
+  comment: ''
+- file: scripts/Analysis/RingFragment/Figs/mNG_fragment.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/ratio_profile_rnai.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/ratio_profile_wt_vs_c56s.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/img_ph.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_c56s.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par2.png
+  comment: ''
+- file: scripts/Analysis/RingPh/Figs/img_ph_ring_par6.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/log_ols_pooled.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/log_ols_polarised.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/log_ols_uniform.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/log_ols_uniform_whole_embryo.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_c56s_rundown.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_l109r_rundown.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_exponents.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/for_paper_exponents_l109r.png
+  comment: ''
+- file: scripts/Analysis/RundownsRegression/Figs/rundown_schematic.png
+  comment: ''
+- file: scripts/Analysis/SecMals/Figs/titration.png
+  comment: ''
+- file: scripts/Analysis/SecMals/Figs/wt_titration.png
+  comment: ''
+- file: scripts/Analysis/SecMals/Figs/L109R.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_eq.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/timelapse.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_mp.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_pre_sb.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/kon.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/koff.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/pie_empty.png
+  comment: ''
+- file: scripts/Analysis/ThreeCompartmentModel/Figs/timescale.png
+  comment: ''
 
 paper:
-  title: FIXME add title
+  title: Optimized PAR-2 RING dimerization mediates cooperative and selective membrane binding for robust cell polarity
   authors:
-    # the corresponding author first; plain ORCID without https://orcid.org/
-    - name: FIXME add name
-      ORCID: 0123-4567-8910-1112
-  # preferably a DOI; `update_config_from_doi()` in the notebook can fill in title and authors from it
-  reference: https://doi.org/10.1234/example
+    - name: Tom Bland
+      ORCID: 0000-0001-6677-8817
+    - name: Nisha Hirani
+      ORCID: 0009-0003-8603-6433
+    - name: David C Briggs
+      ORCID: 0000-0002-9793-7339
+    - name: Riccardo Rossetto
+      ORCID: 0009-0001-2368-6522
+    - name: KangBo Ng
+      ORCID: 0009-0009-2384-7777
+    - name: Ian A Taylor
+      ORCID: 0000-0002-6763-3852
+    - name: Neil Q McDonald
+      ORCID: 0000-0003-0975-6325
+    - name: David Zwicker
+      ORCID: 0000-0002-3909-3334
+    - name: Nathan W Goehring
+      ORCID: 0000-0001-8710-4467
+  reference: https://doi.org/10.1038/s44318-024-00123-3
 
 # --- Added by the codechecker(s) ---
 
 codechecker:
-  - name: FIXME add name
-    ORCID: 0123-4567-8910-1112
+  - name: Alex Dewar
+    ORCID: 0000-0002-2432-5964
 
 # certificate ID from the issue in https://github.com/codecheckers/register/issues
-certificate: 2026-NNN
+certificate: 2026-003
 # DOI of the certificate, e.g. reserved on Zenodo before publishing
 report: https://doi.org/10.5281/zenodo.TODO
 summary: TODO add summary
 # a URL or a list of URLs of the checked code and data
-repository: https://github.com/example/repo
+repository: https://github.com/goehringlab/2024-Bland-EMBO
 # when the check was completed (ISO 8601, in quotes), e.g. "2026-10-03T14:30:00"
-check_time: "YYYY-MM-DDTHH:MM:SS"
+check_time: "2026-12-07T14:30:00"
