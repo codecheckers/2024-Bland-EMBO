@@ -133,7 +133,9 @@ codechecker:
 certificate: 2026-003
 # DOI of the certificate, e.g. reserved on Zenodo before publishing
 report: https://doi.org/10.5281/zenodo.TODO
-summary: TODO add summary
+summary: >
+  The workflow was clearly documented. I was able to reproduce the data and the (main) figures for
+  the paper by following the instructions.
 # a URL or a list of URLs of the checked code and data
 repository: https://github.com/goehringlab/2024-Bland-EMBO
 # when the check was completed (ISO 8601, in quotes), e.g. "2026-10-03T14:30:00"
